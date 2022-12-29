@@ -1,0 +1,5 @@
+{
+  "AppSyncApiName": "usercrud",
+  "DynamoDBBillingMode": "PAY_PER_REQUEST",
+  "DynamoDBEnableServerSideEncryption": false
+}

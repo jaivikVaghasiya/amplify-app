@@ -1,0 +1,16 @@
+projects:
+  usercrud:
+    schemaPath: src/graphql/schema.json
+    includes:
+      - src/graphql/**/*.ts
+    excludes:
+      - ./amplify/**
+    extensions:
+      amplify:
+        codeGenTarget: typescript
+        generatedFileName: types
+        docsFilePath: src/graphql
+        maxDepth: 2
+extensions:
+  amplify:
+    version: 3

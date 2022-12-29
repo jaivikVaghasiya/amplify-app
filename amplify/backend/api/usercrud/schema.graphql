@@ -1,0 +1,47 @@
+# This "input" configures a global authorization rule to enable public access to
+# all models in this schema. Learn more about authorization rules here: https://docs.amplify.aws/cli/graphql/authorization-rules
+type responseType {
+  statusCode: Int!
+  body: AWSJSON!
+  headers: AWSJSON
+}
+
+#* SCREEN
+input user {
+  name: String!
+  age: Int!
+  mobileNo: String!
+}
+
+input UpdateUser {
+  _id: String!
+  name: String!
+  age: Int!
+  mobileNo: String!
+}
+
+type IUser {
+  _id: String!
+  name: String!
+  age: Int!
+  mobileNo: String!
+  isActive: Boolean
+}
+
+type ArrayResponse {
+  statusCode: Int!
+  body: [AWSJSON]
+  headers: AWSJSON
+}
+
+type Query {
+  #* SCREEN QUERY
+  getUser: responseType @function(name: "user-${env}")
+}
+
+type Mutation {
+  #* SCREEN MUTATION
+  addUser(input: user): responseType @function(name: "user-${env}")
+  updateUser(input: UpdateUser): responseType @function(name: "user-${env}")
+  deleteUser(_id: String): responseType @function(name: "user-${env}")
+}

@@ -1,0 +1,31 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-usercrud-dev-125720-authRole",
+      "UnauthRoleArn": "arn:aws:iam::890359181124:role/amplify-usercrud-dev-125720-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::890359181124:role/amplify-usercrud-dev-125720-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-usercrud-dev-125720-deployment",
+      "UnauthRoleName": "amplify-usercrud-dev-125720-unauthRole",
+      "StackName": "amplify-usercrud-dev-125720",
+      "StackId": "arn:aws:cloudformation:us-east-1:890359181124:stack/amplify-usercrud-dev-125720/e849bf50-85b7-11ed-a31a-121a174b4a23",
+      "AmplifyAppId": "d3k4zoqfsky2ya"
+    },
+    "categories": {
+      "function": {
+        "user": {
+          "deploymentBucketName": "amplify-usercrud-dev-125720-deployment",
+          "s3Key": "amplify-builds/user-77544854655330697747-build.zip",
+          "secretsPathAmplifyAppId": "d3k4zoqfsky2ya"
+        },
+        "usercrudlayer": {
+          "deploymentBucketName": "amplify-usercrud-dev-125720-deployment",
+          "s3Key": "amplify-builds/usercrudlayer-LambdaLayerVersion79f0d91f-build.zip"
+        }
+      },
+      "api": {
+        "usercrud": {}
+      }
+    }
+  }
+}

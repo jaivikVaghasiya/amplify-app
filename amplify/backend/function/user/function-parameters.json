@@ -1,0 +1,15 @@
+{
+  "lambdaLayers": [
+    {
+      "type": "ProjectLayer",
+      "resourceName": "usercrudlayer",
+      "env": "dev",
+      "version": "Always choose latest version",
+      "isLatestVersionSelected": true
+    }
+  ],
+  "permissions": {},
+  "secretNames": [
+    "mongodbUrl"
+  ]
+}
